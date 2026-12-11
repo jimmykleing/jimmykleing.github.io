@@ -1,0 +1,1 @@
+import{lt as e,st as t}from"./jsx-runtime-BfZR1MgN.js";var n=e(t(),1),r={submitWaitlist:()=>Promise.resolve({ok:!1,reason:`unavailable`})},i=(0,n.createContext)(r);function a(){return(0,n.useContext)(i)}var o=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;function s(e){return o.test(e.trim())}export{a as i,s as n,r,i as t};

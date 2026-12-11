@@ -1,0 +1,1 @@
+var e={icon:`_icon_1ma5b_1`};export{e as t};
